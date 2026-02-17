@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>قائمة الطلاب</title>
+</head>
+<body>
+    <h1>قائمة الطلاب المسجلين في النظام:</h1>
+    <ul>
+        {% for x in mystudents %}
+            <li>{{ x.name }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
